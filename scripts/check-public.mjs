@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+const catalog=JSON.parse(fs.readFileSync('src/data/catalog.json','utf8'));
+if(catalog.entries.length)throw Error('Public catalog must not contain the private corpus.');
+const tracked=execFileSync('git',['ls-files'],{encoding:'utf8'}).split(/\r?\n/).filter(Boolean);
+for(const f of tracked)if(/^(private\/|artifacts\/|src\/data\/vocabulary\.json$|dist-local\/)|\.(jpg|jpeg|png|zip|tar\.gz)$/i.test(f))throw Error(`Private or generated file tracked: ${f}`);
+const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);
+const bundle=walk('dist').filter(f=>/\.(html|js|json|css)$/.test(f)).map(f=>fs.readFileSync(f,'utf8')).join('\n');
+if(/p01-r01|p09-r21|associate bachelor|intangible cultural heritage|high-quality development/.test(bundle))throw Error('Private vocabulary found in public build.');
+if(/(?:ghp_|github_pat_|art_v2_)[a-zA-Z0-9_]{10,}/.test(bundle))throw Error('Credential-like content found.');
+console.log('Public build checked: no private corpus, source images, backups or credentials.');
