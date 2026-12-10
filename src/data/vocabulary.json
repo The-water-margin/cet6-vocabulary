@@ -1,0 +1,2711 @@
+{
+  "schemaVersion": 1,
+  "title": "六级必考词汇预测",
+  "source": "词汇整理自用户提供的“我是瑞斯拜”2026年下半年考前预测资料。",
+  "notice": "预测词汇仅供复习参考，不代表官方考试范围。",
+  "topics": [
+    {
+      "id": "t01",
+      "name": "时政核心高频"
+    },
+    {
+      "id": "t02",
+      "name": "国家发展与社会民生"
+    },
+    {
+      "id": "t03",
+      "name": "人工智能与现代科技"
+    },
+    {
+      "id": "t04",
+      "name": "中国传统文化与文化传承"
+    },
+    {
+      "id": "t05",
+      "name": "校园生活与现代教育"
+    },
+    {
+      "id": "t06",
+      "name": "心理健康与个人成长"
+    },
+    {
+      "id": "t07",
+      "name": "社会生活与职场发展"
+    },
+    {
+      "id": "t08",
+      "name": "经济发展与消费观念"
+    },
+    {
+      "id": "t09",
+      "name": "环境保护与绿色发展"
+    },
+    {
+      "id": "t10",
+      "name": "医疗卫生与健康生活"
+    },
+    {
+      "id": "t11",
+      "name": "互联网与数字生活（含即时配送/O2O）"
+    },
+    {
+      "id": "t12",
+      "name": "科研实验与阅读高频词"
+    },
+    {
+      "id": "t13",
+      "name": "作文题干与写作高频词"
+    }
+  ],
+  "entries": [
+    {
+      "id": "p01-r01",
+      "topicId": "t01",
+      "page": 1,
+      "row": 1,
+      "english": "high-quality development",
+      "chinese": "高质量发展",
+      "original": {
+        "english": "high-quality development",
+        "chinese": "高质量发展"
+      }
+    },
+    {
+      "id": "p01-r02",
+      "topicId": "t01",
+      "page": 1,
+      "row": 2,
+      "english": "social security",
+      "chinese": "社会保障",
+      "original": {
+        "english": "social security",
+        "chinese": "社会保障"
+      }
+    },
+    {
+      "id": "p01-r03",
+      "topicId": "t01",
+      "page": 1,
+      "row": 3,
+      "english": "new quality productive forces",
+      "chinese": "新质生产力",
+      "original": {
+        "english": "new quality productive forces",
+        "chinese": "新质生产力"
+      }
+    },
+    {
+      "id": "p01-r04",
+      "topicId": "t01",
+      "page": 1,
+      "row": 4,
+      "english": "high-standard opening up",
+      "chinese": "高水平对外开放",
+      "original": {
+        "english": "high-standard opening up",
+        "chinese": "高水平对外开放"
+      }
+    },
+    {
+      "id": "p01-r05",
+      "topicId": "t01",
+      "page": 1,
+      "row": 5,
+      "english": "reform and opening up",
+      "chinese": "改革开放",
+      "original": {
+        "english": "reform and opening up",
+        "chinese": "改革开放"
+      }
+    },
+    {
+      "id": "p01-r06",
+      "topicId": "t01",
+      "page": 1,
+      "row": 6,
+      "english": "rural revitalization",
+      "chinese": "乡村振兴",
+      "original": {
+        "english": "rural revitalization",
+        "chinese": "乡村振兴"
+      }
+    },
+    {
+      "id": "p01-r07",
+      "topicId": "t01",
+      "page": 1,
+      "row": 7,
+      "english": "rural / remote rural areas",
+      "chinese": "乡村 / 偏远农村地区",
+      "original": {
+        "english": "rural / remote rural areas",
+        "chinese": "乡村 / 偏远农村地区"
+      }
+    },
+    {
+      "id": "p01-r08",
+      "topicId": "t01",
+      "page": 1,
+      "row": 8,
+      "english": "urban",
+      "chinese": "城市的",
+      "original": {
+        "english": "urban",
+        "chinese": "城市的"
+      }
+    },
+    {
+      "id": "p01-r09",
+      "topicId": "t01",
+      "page": 1,
+      "row": 9,
+      "english": "artificial intelligence (AI)",
+      "chinese": "人工智能（intelligence 情报/智能；intelligent = smart 智能的）",
+      "original": {
+        "english": "artificial intelligence (AI)",
+        "chinese": "人工智能（intelligence 情报/智能；intelligent = smart 智能的）"
+      }
+    },
+    {
+      "id": "p01-r10",
+      "topicId": "t01",
+      "page": 1,
+      "row": 10,
+      "english": "intellectual / intellectual property (IP)",
+      "chinese": "智力的 / 知识产权",
+      "original": {
+        "english": "intellectual / intellectual property (IP)",
+        "chinese": "智力的 / 知识产权"
+      }
+    },
+    {
+      "id": "p01-r11",
+      "topicId": "t01",
+      "page": 1,
+      "row": 11,
+      "english": "scientific and technological innovation",
+      "chinese": "科技创新",
+      "original": {
+        "english": "scientific and technological innovation",
+        "chinese": "科技创新"
+      }
+    },
+    {
+      "id": "p01-r12",
+      "topicId": "t01",
+      "page": 1,
+      "row": 12,
+      "english": "intangible cultural heritage",
+      "chinese": "非物质文化遗产",
+      "original": {
+        "english": "intangible cultural heritage",
+        "chinese": "非物质文化遗产"
+      }
+    },
+    {
+      "id": "p01-r13",
+      "topicId": "t01",
+      "page": 1,
+      "row": 13,
+      "english": "inherit",
+      "chinese": "继承",
+      "original": {
+        "english": "inherit",
+        "chinese": "继承"
+      }
+    },
+    {
+      "id": "p01-r14",
+      "topicId": "t01",
+      "page": 1,
+      "row": 14,
+      "english": "people-to-people exchanges",
+      "chinese": "人文交流",
+      "original": {
+        "english": "people-to-people exchanges",
+        "chinese": "人文交流"
+      }
+    },
+    {
+      "id": "p01-r15",
+      "topicId": "t01",
+      "page": 1,
+      "row": 15,
+      "english": "expand domestic demand",
+      "chinese": "扩大内需",
+      "original": {
+        "english": "expand domestic demand",
+        "chinese": "扩大内需"
+      }
+    },
+    {
+      "id": "p01-r16",
+      "topicId": "t01",
+      "page": 1,
+      "row": 16,
+      "english": "trade in services",
+      "chinese": "服务贸易",
+      "original": {
+        "english": "trade in services",
+        "chinese": "服务贸易"
+      }
+    },
+    {
+      "id": "p01-r17",
+      "topicId": "t01",
+      "page": 1,
+      "row": 17,
+      "english": "green and low-carbon transition",
+      "chinese": "绿色低碳转型",
+      "original": {
+        "english": "green and low-carbon transition",
+        "chinese": "绿色低碳转型"
+      }
+    },
+    {
+      "id": "p01-r18",
+      "topicId": "t01",
+      "page": 1,
+      "row": 18,
+      "english": "digital transformation",
+      "chinese": "数字化转型",
+      "original": {
+        "english": "digital transformation",
+        "chinese": "数字化转型"
+      }
+    },
+    {
+      "id": "p01-r19",
+      "topicId": "t01",
+      "page": 1,
+      "row": 19,
+      "english": "carbon peaking / carbon neutrality",
+      "chinese": "碳达峰 / 碳中和",
+      "original": {
+        "english": "carbon peaking / carbon neutrality",
+        "chinese": "碳达峰 / 碳中和"
+      }
+    },
+    {
+      "id": "p01-r20",
+      "topicId": "t02",
+      "page": 1,
+      "row": 20,
+      "english": "develop new quality productive forces",
+      "chinese": "发展新质生产力",
+      "original": {
+        "english": "develop new quality productive forces",
+        "chinese": "发展新质生产力"
+      }
+    },
+    {
+      "id": "p01-r21",
+      "topicId": "t02",
+      "page": 1,
+      "row": 21,
+      "english": "promote high-quality development",
+      "chinese": "推动高质量发展",
+      "original": {
+        "english": "promote high-quality development",
+        "chinese": "推动高质量发展"
+      }
+    },
+    {
+      "id": "p01-r22",
+      "topicId": "t02",
+      "page": 1,
+      "row": 22,
+      "english": "Chinese modernization / modernize",
+      "chinese": "中国式现代化 / 使现代化",
+      "original": {
+        "english": "Chinese modernization / modernize",
+        "chinese": "中国式现代化 / 使现代化"
+      }
+    },
+    {
+      "id": "p01-r23",
+      "topicId": "t02",
+      "page": 1,
+      "row": 23,
+      "english": "reform and opening up / high-standard opening up",
+      "chinese": "改革开放 / 高水平对外开放",
+      "original": {
+        "english": "reform and opening up / high-standard opening up",
+        "chinese": "改革开放 / 高水平对外开放"
+      }
+    },
+    {
+      "id": "p01-r24",
+      "topicId": "t02",
+      "page": 1,
+      "row": 24,
+      "english": "rural revitalization / advance rural revitalization",
+      "chinese": "乡村振兴 / 推进乡村振兴",
+      "original": {
+        "english": "rural revitalization / advance rural revitalization",
+        "chinese": "乡村振兴 / 推进乡村振兴"
+      }
+    },
+    {
+      "id": "p01-r25",
+      "topicId": "t02",
+      "page": 1,
+      "row": 25,
+      "english": "poverty alleviation / alleviate poverty",
+      "chinese": "扶贫",
+      "original": {
+        "english": "poverty alleviation / alleviate poverty",
+        "chinese": "扶贫"
+      }
+    },
+    {
+      "id": "p01-r26",
+      "topicId": "t02",
+      "page": 1,
+      "row": 26,
+      "english": "urbanization",
+      "chinese": "城市化",
+      "original": {
+        "english": "urbanization",
+        "chinese": "城市化"
+      }
+    },
+    {
+      "id": "p02-r01",
+      "topicId": "t02",
+      "page": 2,
+      "row": 1,
+      "english": "infrastructure / public facilities",
+      "chinese": "基础设施 / 公共设施",
+      "original": {
+        "english": "infrastructure / public facilities",
+        "chinese": "基础设施 / 公共设施"
+      }
+    },
+    {
+      "id": "p02-r02",
+      "topicId": "t02",
+      "page": 2,
+      "row": 2,
+      "english": "power grid / bridge",
+      "chinese": "电网 / 桥梁",
+      "original": {
+        "english": "power grid / bridge",
+        "chinese": "电网 / 桥梁"
+      }
+    },
+    {
+      "id": "p02-r03",
+      "topicId": "t02",
+      "page": 2,
+      "row": 3,
+      "english": "common prosperity / prosperous",
+      "chinese": "共同富裕 / 繁荣的",
+      "original": {
+        "english": "common prosperity / prosperous",
+        "chinese": "共同富裕 / 繁荣的"
+      }
+    },
+    {
+      "id": "p02-r04",
+      "topicId": "t02",
+      "page": 2,
+      "row": 4,
+      "english": "population aging / aging population / aging society / aging community",
+      "chinese": "人口老龄化 / 老龄化人口 / 老龄化社会 / 老龄化社区",
+      "original": {
+        "english": "population aging / aging population / aging society / aging community",
+        "chinese": "人口老龄化 / 老龄化人口 / 老龄化社会 / 老龄化社区"
+      }
+    },
+    {
+      "id": "p02-r05",
+      "topicId": "t02",
+      "page": 2,
+      "row": 5,
+      "english": "silver economy / elderly consumers",
+      "chinese": "银发经济 / 老年消费者",
+      "original": {
+        "english": "silver economy / elderly consumers",
+        "chinese": "银发经济 / 老年消费者"
+      }
+    },
+    {
+      "id": "p02-r06",
+      "topicId": "t02",
+      "page": 2,
+      "row": 6,
+      "english": "elderly care services",
+      "chinese": "养老服务",
+      "original": {
+        "english": "elderly care services",
+        "chinese": "养老服务"
+      }
+    },
+    {
+      "id": "p02-r07",
+      "topicId": "t02",
+      "page": 2,
+      "row": 7,
+      "english": "social security / social welfare",
+      "chinese": "社会保障 / 社会福利",
+      "original": {
+        "english": "social security / social welfare",
+        "chinese": "社会保障 / 社会福利"
+      }
+    },
+    {
+      "id": "p02-r08",
+      "topicId": "t02",
+      "page": 2,
+      "row": 8,
+      "english": "public services / public transport",
+      "chinese": "公共服务 / 公共交通",
+      "original": {
+        "english": "public services / public transport",
+        "chinese": "公共服务 / 公共交通"
+      }
+    },
+    {
+      "id": "p02-r09",
+      "topicId": "t02",
+      "page": 2,
+      "row": 9,
+      "english": "people’s livelihoods / people’s well-being",
+      "chinese": "民生 / 民生福祉",
+      "original": {
+        "english": "people’s livelihoods / people’s well-being",
+        "chinese": "民生 / 民生福祉"
+      }
+    },
+    {
+      "id": "p02-r10",
+      "topicId": "t02",
+      "page": 2,
+      "row": 10,
+      "english": "regional development",
+      "chinese": "区域发展",
+      "original": {
+        "english": "regional development",
+        "chinese": "区域发展"
+      }
+    },
+    {
+      "id": "p02-r11",
+      "topicId": "t02",
+      "page": 2,
+      "row": 11,
+      "english": "Yangtze River Delta / Greater Bay Area",
+      "chinese": "长三角 / 粤港澳大湾区",
+      "original": {
+        "english": "Yangtze River Delta / Greater Bay Area",
+        "chinese": "长三角 / 粤港澳大湾区"
+      }
+    },
+    {
+      "id": "p02-r12",
+      "topicId": "t02",
+      "page": 2,
+      "row": 12,
+      "english": "Pilot Free Trade Zone",
+      "chinese": "自由贸易试验区",
+      "original": {
+        "english": "Pilot Free Trade Zone",
+        "chinese": "自由贸易试验区"
+      }
+    },
+    {
+      "id": "p02-r13",
+      "topicId": "t02",
+      "page": 2,
+      "row": 13,
+      "english": "airport / high-speed rail station / high-speed railway",
+      "chinese": "机场 / 高铁站 / 高铁",
+      "original": {
+        "english": "airport / high-speed rail station / high-speed railway",
+        "chinese": "机场 / 高铁站 / 高铁"
+      }
+    },
+    {
+      "id": "p02-r14",
+      "topicId": "t02",
+      "page": 2,
+      "row": 14,
+      "english": "Belt and Road cooperation / Belt and Road Initiative (BRI)",
+      "chinese": "“一带一路”合作 / “一带一路”倡议",
+      "original": {
+        "english": "Belt and Road cooperation / Belt and Road Initiative (BRI)",
+        "chinese": "“一带一路”合作 / “一带一路”倡议"
+      }
+    },
+    {
+      "id": "p02-r15",
+      "topicId": "t02",
+      "page": 2,
+      "row": 15,
+      "english": "accessible facilities and services / barrier-free access",
+      "chinese": "无障碍设施与服务 / 无障碍通行",
+      "original": {
+        "english": "accessible facilities and services / barrier-free access",
+        "chinese": "无障碍设施与服务 / 无障碍通行"
+      }
+    },
+    {
+      "id": "p02-r16",
+      "topicId": "t02",
+      "page": 2,
+      "row": 16,
+      "english": "disabled people",
+      "chinese": "残障人士",
+      "original": {
+        "english": "disabled people",
+        "chinese": "残障人士"
+      }
+    },
+    {
+      "id": "p02-r17",
+      "topicId": "t02",
+      "page": 2,
+      "row": 17,
+      "english": "narrow the gap / bridge the gap",
+      "chinese": "缩小差距",
+      "original": {
+        "english": "narrow the gap / bridge the gap",
+        "chinese": "缩小差距"
+      }
+    },
+    {
+      "id": "p02-r18",
+      "topicId": "t02",
+      "page": 2,
+      "row": 18,
+      "english": "population / demographic structure",
+      "chinese": "人口 / 人口结构",
+      "original": {
+        "english": "population / demographic structure",
+        "chinese": "人口 / 人口结构"
+      }
+    },
+    {
+      "id": "p02-r19",
+      "topicId": "t03",
+      "page": 2,
+      "row": 19,
+      "english": "AI / generative AI",
+      "chinese": "人工智能 / 生成式人工智能",
+      "original": {
+        "english": "AI / generative AI",
+        "chinese": "人工智能 / 生成式人工智能"
+      }
+    },
+    {
+      "id": "p02-r20",
+      "topicId": "t03",
+      "page": 2,
+      "row": 20,
+      "english": "artificial / manual",
+      "chinese": "人造的 / 手工的、人工的",
+      "original": {
+        "english": "artificial / manual",
+        "chinese": "人造的 / 手工的、人工的"
+      }
+    },
+    {
+      "id": "p02-r21",
+      "topicId": "t03",
+      "page": 2,
+      "row": 21,
+      "english": "smart economy / smart device",
+      "chinese": "智能经济 / 智能设备",
+      "original": {
+        "english": "smart economy / smart device",
+        "chinese": "智能经济 / 智能设备"
+      }
+    },
+    {
+      "id": "p02-r22",
+      "topicId": "t03",
+      "page": 2,
+      "row": 22,
+      "english": "AI agent (codex / Claude Code)",
+      "chinese": "AI智能体",
+      "original": {
+        "english": "AI agent (codex / Claude Code)",
+        "chinese": "AI智能体"
+      }
+    },
+    {
+      "id": "p02-r23",
+      "topicId": "t03",
+      "page": 2,
+      "row": 23,
+      "english": "large language model (LLM) / token",
+      "chinese": "大语言模型 / 词元",
+      "original": {
+        "english": "large language model (LLM) / token",
+        "chinese": "大语言模型 / 词元"
+      }
+    },
+    {
+      "id": "p02-r24",
+      "topicId": "t03",
+      "page": 2,
+      "row": 24,
+      "english": "algorithm",
+      "chinese": "算法",
+      "original": {
+        "english": "algorithm",
+        "chinese": "算法"
+      }
+    },
+    {
+      "id": "p02-r25",
+      "topicId": "t03",
+      "page": 2,
+      "row": 25,
+      "english": "automation",
+      "chinese": "自动化",
+      "original": {
+        "english": "automation",
+        "chinese": "自动化"
+      }
+    },
+    {
+      "id": "p03-r01",
+      "topicId": "t03",
+      "page": 3,
+      "row": 1,
+      "english": "automatic vehicle / self-driving car / autonomous vehicle / driverless car",
+      "chinese": "自动驾驶汽车 / 无人驾驶汽车",
+      "original": {
+        "english": "automatic vehicle / self-driving car / autonomous vehicle / driverless car",
+        "chinese": "自动驾驶汽车 / 无人驾驶汽车"
+      },
+      "note": "原文 automatic vehicle 按资料保留；此组讨论自动驾驶，优先记忆组内 self-driving car / autonomous vehicle，assisted driving 是辅助驾驶，不能混同。"
+    },
+    {
+      "id": "p03-r02",
+      "topicId": "t03",
+      "page": 3,
+      "row": 2,
+      "english": "assisted driving",
+      "chinese": "辅助驾驶",
+      "original": {
+        "english": "assisted driving",
+        "chinese": "辅助驾驶"
+      }
+    },
+    {
+      "id": "p03-r03",
+      "topicId": "t03",
+      "page": 3,
+      "row": 3,
+      "english": "drone / unmanned aircraft",
+      "chinese": "无人机",
+      "original": {
+        "english": "drone / unmanned aircraft",
+        "chinese": "无人机"
+      }
+    },
+    {
+      "id": "p03-r04",
+      "topicId": "t03",
+      "page": 3,
+      "row": 4,
+      "english": "machine learning / deep learning",
+      "chinese": "机器学习 / 深度学习",
+      "original": {
+        "english": "machine learning / deep learning",
+        "chinese": "机器学习 / 深度学习"
+      }
+    },
+    {
+      "id": "p03-r05",
+      "topicId": "t03",
+      "page": 3,
+      "row": 5,
+      "english": "humanoid robot",
+      "chinese": "人形机器人",
+      "original": {
+        "english": "humanoid robot",
+        "chinese": "人形机器人"
+      }
+    },
+    {
+      "id": "p03-r06",
+      "topicId": "t03",
+      "page": 3,
+      "row": 6,
+      "english": "virtual reality (VR) / augmented reality (AR) / mixed reality (MR)",
+      "chinese": "虚拟现实 / 增强现实 / 混合现实",
+      "original": {
+        "english": "virtual reality (VR) / augmented reality (AR) / mixed reality (MR)",
+        "chinese": "虚拟现实 / 增强现实 / 混合现实"
+      }
+    },
+    {
+      "id": "p03-r07",
+      "topicId": "t03",
+      "page": 3,
+      "row": 7,
+      "english": "5G / Internet of Things (IoT)",
+      "chinese": "5G / 物联网",
+      "original": {
+        "english": "5G / Internet of Things (IoT)",
+        "chinese": "5G / 物联网"
+      }
+    },
+    {
+      "id": "p03-r08",
+      "topicId": "t03",
+      "page": 3,
+      "row": 8,
+      "english": "big data / cloud computing",
+      "chinese": "大数据 / 云计算",
+      "original": {
+        "english": "big data / cloud computing",
+        "chinese": "大数据 / 云计算"
+      }
+    },
+    {
+      "id": "p03-r09",
+      "topicId": "t03",
+      "page": 3,
+      "row": 9,
+      "english": "cryptocurrency / blockchain",
+      "chinese": "虚拟货币 / 区块链",
+      "original": {
+        "english": "cryptocurrency / blockchain",
+        "chinese": "虚拟货币 / 区块链"
+      }
+    },
+    {
+      "id": "p03-r10",
+      "topicId": "t03",
+      "page": 3,
+      "row": 10,
+      "english": "data privacy / data security / privacy / private",
+      "chinese": "数据隐私 / 数据安全 / 隐私 / 私人的",
+      "original": {
+        "english": "data privacy / data security / privacy / private",
+        "chinese": "数据隐私 / 数据安全 / 隐私 / 私人的"
+      }
+    },
+    {
+      "id": "p03-r11",
+      "topicId": "t03",
+      "page": 3,
+      "row": 11,
+      "english": "cybersecurity / cyberattack",
+      "chinese": "网络安全 / 网络攻击",
+      "original": {
+        "english": "cybersecurity / cyberattack",
+        "chinese": "网络安全 / 网络攻击"
+      }
+    },
+    {
+      "id": "p03-r12",
+      "topicId": "t03",
+      "page": 3,
+      "row": 12,
+      "english": "algorithmic bias",
+      "chinese": "算法偏见",
+      "original": {
+        "english": "algorithmic bias",
+        "chinese": "算法偏见"
+      }
+    },
+    {
+      "id": "p03-r13",
+      "topicId": "t03",
+      "page": 3,
+      "row": 13,
+      "english": "technological breakthrough and innovation",
+      "chinese": "技术突破与创新",
+      "original": {
+        "english": "technological breakthrough and innovation",
+        "chinese": "技术突破与创新"
+      }
+    },
+    {
+      "id": "p03-r14",
+      "topicId": "t03",
+      "page": 3,
+      "row": 14,
+      "english": "human-machine collaboration / cooperation",
+      "chinese": "人机协作 / 合作",
+      "original": {
+        "english": "human-machine collaboration / cooperation",
+        "chinese": "人机协作 / 合作"
+      }
+    },
+    {
+      "id": "p03-r15",
+      "topicId": "t03",
+      "page": 3,
+      "row": 15,
+      "english": "AI ethics / ethical concern",
+      "chinese": "人工智能伦理 / 伦理担忧",
+      "original": {
+        "english": "AI ethics / ethical concern",
+        "chinese": "人工智能伦理 / 伦理担忧"
+      }
+    },
+    {
+      "id": "p03-r16",
+      "topicId": "t04",
+      "page": 3,
+      "row": 16,
+      "english": "family teachings / precepts",
+      "chinese": "家训",
+      "original": {
+        "english": "family teachings / precepts",
+        "chinese": "家训"
+      }
+    },
+    {
+      "id": "p03-r17",
+      "topicId": "t04",
+      "page": 3,
+      "row": 17,
+      "english": "family traditions and values",
+      "chinese": "家风",
+      "original": {
+        "english": "family traditions and values",
+        "chinese": "家风"
+      }
+    },
+    {
+      "id": "p03-r18",
+      "topicId": "t04",
+      "page": 3,
+      "row": 18,
+      "english": "virtue / frugal / frugality / diligent / diligence",
+      "chinese": "美德 / 节俭的 / 节俭 / 勤奋的 / 勤奋",
+      "original": {
+        "english": "virtue / frugal / frugality / diligent / diligence",
+        "chinese": "美德 / 节俭的 / 节俭 / 勤奋的 / 勤奋"
+      }
+    },
+    {
+      "id": "p03-r19",
+      "topicId": "t04",
+      "page": 3,
+      "row": 19,
+      "english": "filial piety / respect for parents",
+      "chinese": "孝道 / 孝敬父母",
+      "original": {
+        "english": "filial piety / respect for parents",
+        "chinese": "孝道 / 孝敬父母"
+      }
+    },
+    {
+      "id": "p03-r20",
+      "topicId": "t04",
+      "page": 3,
+      "row": 20,
+      "english": "Confucian / Confucianism",
+      "chinese": "儒家的 / 儒家思想",
+      "original": {
+        "english": "Confucian / Confucianism",
+        "chinese": "儒家的 / 儒家思想"
+      }
+    },
+    {
+      "id": "p03-r21",
+      "topicId": "t04",
+      "page": 3,
+      "row": 21,
+      "english": "cultural identity / cultural confidence",
+      "chinese": "文化认同 / 文化自信",
+      "original": {
+        "english": "cultural identity / cultural confidence",
+        "chinese": "文化认同 / 文化自信"
+      }
+    },
+    {
+      "id": "p03-r22",
+      "topicId": "t04",
+      "page": 3,
+      "row": 22,
+      "english": "diversity",
+      "chinese": "多样性",
+      "original": {
+        "english": "diversity",
+        "chinese": "多样性"
+      }
+    },
+    {
+      "id": "p03-r23",
+      "topicId": "t04",
+      "page": 3,
+      "row": 23,
+      "english": "traditional / conventional",
+      "chinese": "传统的 / 常规的",
+      "original": {
+        "english": "traditional / conventional",
+        "chinese": "传统的 / 常规的"
+      }
+    },
+    {
+      "id": "p03-r24",
+      "topicId": "t04",
+      "page": 3,
+      "row": 24,
+      "english": "traditional handicrafts / craftsman / craftsmanship",
+      "chinese": "传统手工艺 / 工匠 / 工艺",
+      "original": {
+        "english": "traditional handicrafts / craftsman / craftsmanship",
+        "chinese": "传统手工艺 / 工匠 / 工艺"
+      }
+    },
+    {
+      "id": "p03-r25",
+      "topicId": "t04",
+      "page": 3,
+      "row": 25,
+      "english": "spirit of craftsmanship / exquisite craftsmanship",
+      "chinese": "工匠精神 / 精湛工艺",
+      "original": {
+        "english": "spirit of craftsmanship / exquisite craftsmanship",
+        "chinese": "工匠精神 / 精湛工艺"
+      }
+    },
+    {
+      "id": "p04-r01",
+      "topicId": "t04",
+      "page": 4,
+      "row": 1,
+      "english": "pass down / hand down",
+      "chinese": "传承",
+      "original": {
+        "english": "pass down / hand down",
+        "chinese": "传承"
+      }
+    },
+    {
+      "id": "p04-r02",
+      "topicId": "t04",
+      "page": 4,
+      "row": 2,
+      "english": "preserve / revitalize",
+      "chinese": "保护、保存 / 振兴",
+      "original": {
+        "english": "preserve / revitalize",
+        "chinese": "保护、保存 / 振兴"
+      }
+    },
+    {
+      "id": "p04-r03",
+      "topicId": "t04",
+      "page": 4,
+      "row": 3,
+      "english": "folk art / national treasure",
+      "chinese": "民间艺术 / 国宝",
+      "original": {
+        "english": "folk art / national treasure",
+        "chinese": "民间艺术 / 国宝"
+      }
+    },
+    {
+      "id": "p04-r04",
+      "topicId": "t04",
+      "page": 4,
+      "row": 4,
+      "english": "customs and traditions",
+      "chinese": "风俗与传统",
+      "original": {
+        "english": "customs and traditions",
+        "chinese": "风俗与传统"
+      }
+    },
+    {
+      "id": "p04-r05",
+      "topicId": "t04",
+      "page": 4,
+      "row": 5,
+      "english": "ceremony / ritual",
+      "chinese": "仪式",
+      "original": {
+        "english": "ceremony / ritual",
+        "chinese": "仪式"
+      }
+    },
+    {
+      "id": "p04-r06",
+      "topicId": "t04",
+      "page": 4,
+      "row": 6,
+      "english": "etiquette / manners",
+      "chinese": "礼仪 / 礼貌",
+      "original": {
+        "english": "etiquette / manners",
+        "chinese": "礼仪 / 礼貌"
+      }
+    },
+    {
+      "id": "p04-r07",
+      "topicId": "t04",
+      "page": 4,
+      "row": 7,
+      "english": "dynasty / Tang Dynasty",
+      "chinese": "朝代 / 唐朝",
+      "original": {
+        "english": "dynasty / Tang Dynasty",
+        "chinese": "朝代 / 唐朝"
+      }
+    },
+    {
+      "id": "p04-r08",
+      "topicId": "t04",
+      "page": 4,
+      "row": 8,
+      "english": "symbol / symbolize / symbolic",
+      "chinese": "象征 / 象征（v.）/ 象征性的（adj.）",
+      "original": {
+        "english": "symbol / symbolize / symbolic",
+        "chinese": "象征 / 象征（v.）/ 象征性的（adj.）"
+      }
+    },
+    {
+      "id": "p04-r09",
+      "topicId": "t05",
+      "page": 4,
+      "row": 9,
+      "english": "freshman / sophomore / junior / senior / graduate",
+      "chinese": "大一 / 大二 / 大三 / 大四学生 / 毕业生",
+      "original": {
+        "english": "freshman / sophomore / junior / senior / graduate",
+        "chinese": "大一 / 大二 / 大三 / 大四学生 / 毕业生"
+      }
+    },
+    {
+      "id": "p04-r10",
+      "topicId": "t05",
+      "page": 4,
+      "row": 10,
+      "english": "undergraduate / bachelor (B.A.) / associate degree / diploma",
+      "chinese": "本科生 / 学士学位 / 副学士 / 文凭证书",
+      "original": {
+        "english": "undergraduate / bachelor (B.A.) / associate bachelor / diploma",
+        "chinese": "本科生 / 学士学位 / 副学士 / 文凭证书"
+      },
+      "note": "原文 associate bachelor；副学士通常称 associate degree。B.A. 特指文学学士。原始内容保存在 original 字段。"
+    },
+    {
+      "id": "p04-r11",
+      "topicId": "t05",
+      "page": 4,
+      "row": 11,
+      "english": "postgraduate / master / doctorate / PhD",
+      "chinese": "研究生 / 硕士 / 博士",
+      "original": {
+        "english": "postgraduate / master / doctorate / PhD",
+        "chinese": "研究生 / 硕士 / 博士"
+      },
+      "note": "doctorate / PhD 在原图共用“博士”；doctorate 指博士学位，PhD 指哲学博士学位。"
+    },
+    {
+      "id": "p04-r12",
+      "topicId": "t05",
+      "page": 4,
+      "row": 12,
+      "english": "college / university / community college",
+      "chinese": "学院 / 大学 / 社区大学",
+      "original": {
+        "english": "college / university / community college",
+        "chinese": "学院 / 大学 / 社区大学"
+      }
+    },
+    {
+      "id": "p04-r13",
+      "topicId": "t05",
+      "page": 4,
+      "row": 13,
+      "english": "school / campus / clinic / library",
+      "chinese": "学校 / 校园 / 诊所 / 图书馆",
+      "original": {
+        "english": "school / campus / clinic / library",
+        "chinese": "学校 / 校园 / 诊所 / 图书馆"
+      }
+    },
+    {
+      "id": "p04-r14",
+      "topicId": "t05",
+      "page": 4,
+      "row": 14,
+      "english": "faculty / facility",
+      "chinese": "全体教员 / 设施设备",
+      "original": {
+        "english": "faculty / facility",
+        "chinese": "全体教员 / 设施设备"
+      }
+    },
+    {
+      "id": "p04-r15",
+      "topicId": "t05",
+      "page": 4,
+      "row": 15,
+      "english": "teacher / instructor / lecturer / tutor / professor / associate professor / assistant professor",
+      "chinese": "教师 / 导师 / 讲师 / 辅导导师 / 教授 / 副教授 / 助理教授",
+      "original": {
+        "english": "teacher / instructor / lecturer / tutor / professor / associate professor / assistant professor",
+        "chinese": "教师 / 导师 / 讲师 / 辅导导师 / 教授 / 副教授 / 助理教授"
+      }
+    },
+    {
+      "id": "p04-r16",
+      "topicId": "t05",
+      "page": 4,
+      "row": 16,
+      "english": "dining hall / canteen / cafeteria",
+      "chinese": "食堂",
+      "original": {
+        "english": "dining hall / canteen / cafeteria",
+        "chinese": "食堂"
+      }
+    },
+    {
+      "id": "p04-r17",
+      "topicId": "t05",
+      "page": 4,
+      "row": 17,
+      "english": "dormitory (dorm) / accommodation",
+      "chinese": "宿舍 / 食宿",
+      "original": {
+        "english": "dormitory (dorm) / accommodation",
+        "chinese": "宿舍 / 食宿"
+      }
+    },
+    {
+      "id": "p04-r18",
+      "topicId": "t05",
+      "page": 4,
+      "row": 18,
+      "english": "class / lecture / lesson",
+      "chinese": "班级、课程 / 讲座 / 课程",
+      "original": {
+        "english": "class / lecture / lesson",
+        "chinese": "班级、课程 / 讲座 / 课程"
+      }
+    },
+    {
+      "id": "p04-r19",
+      "topicId": "t05",
+      "page": 4,
+      "row": 19,
+      "english": "curriculum / syllabus / extracurricular",
+      "chinese": "课程体系 / 教学大纲 / 课外的",
+      "original": {
+        "english": "curriculum / syllabus / extracurricular",
+        "chinese": "课程体系 / 教学大纲 / 课外的"
+      }
+    },
+    {
+      "id": "p04-r20",
+      "topicId": "t05",
+      "page": 4,
+      "row": 20,
+      "english": "homework / assignment / assign / deadline",
+      "chinese": "作业 / 任务作业 / 分配 / 截止日期",
+      "original": {
+        "english": "homework / assignment / assign / deadline",
+        "chinese": "作业 / 任务作业 / 分配 / 截止日期"
+      }
+    },
+    {
+      "id": "p04-r21",
+      "topicId": "t05",
+      "page": 4,
+      "row": 21,
+      "english": "handout / certificate",
+      "chinese": "讲义、手册 / 证书",
+      "original": {
+        "english": "handout / certificate",
+        "chinese": "讲义、手册 / 证书"
+      }
+    },
+    {
+      "id": "p04-r22",
+      "topicId": "t05",
+      "page": 4,
+      "row": 22,
+      "english": "club / student union",
+      "chinese": "社团 / 学生会",
+      "original": {
+        "english": "club / student union",
+        "chinese": "社团 / 学生会"
+      }
+    },
+    {
+      "id": "p04-r23",
+      "topicId": "t05",
+      "page": 4,
+      "row": 23,
+      "english": "internship / fieldwork / field trip / job hunting",
+      "chinese": "实习 / 实地考察 / 野外实习 / 求职",
+      "original": {
+        "english": "internship / fieldwork / field trip / job hunting",
+        "chinese": "实习 / 实地考察 / 野外实习 / 求职"
+      }
+    },
+    {
+      "id": "p04-r24",
+      "topicId": "t05",
+      "page": 4,
+      "row": 24,
+      "english": "online courses / MOOCs / online education / distance learning / internet-based learning",
+      "chinese": "网课 / 慕课 / 在线教育 / 远程学习",
+      "original": {
+        "english": "online courses / MOOCs / online education / distance learning / internet-based learning",
+        "chinese": "网课 / 慕课 / 在线教育 / 远程学习"
+      }
+    },
+    {
+      "id": "p05-r01",
+      "topicId": "t05",
+      "page": 5,
+      "row": 1,
+      "english": "cram / cram school",
+      "chinese": "填鸭式学习 / 补习学校",
+      "original": {
+        "english": "cram / cram school",
+        "chinese": "填鸭式学习 / 补习学校"
+      }
+    },
+    {
+      "id": "p05-r02",
+      "topicId": "t05",
+      "page": 5,
+      "row": 2,
+      "english": "thesis",
+      "chinese": "毕业论文",
+      "original": {
+        "english": "thesis",
+        "chinese": "毕业论文"
+      }
+    },
+    {
+      "id": "p05-r03",
+      "topicId": "t05",
+      "page": 5,
+      "row": 3,
+      "english": "academic integrity / plagiarize / plagiarism / plagiarist / AI-generated",
+      "chinese": "学术诚信 / 抄袭（v.）/ 抄袭（n.）/ 抄袭者 / AI生成的",
+      "original": {
+        "english": "academic integrity / plagiarize / plagiarism / plagiarist / AI-generated",
+        "chinese": "学术诚信 / 抄袭（v.）/ 抄袭（n.）/ 抄袭者 / AI生成的"
+      }
+    },
+    {
+      "id": "p05-r04",
+      "topicId": "t05",
+      "page": 5,
+      "row": 4,
+      "english": "scholarship / tuition / fee",
+      "chinese": "奖学金 / 学费 / 费用",
+      "original": {
+        "english": "scholarship / tuition / fee",
+        "chinese": "奖学金 / 学费 / 费用"
+      }
+    },
+    {
+      "id": "p05-r05",
+      "topicId": "t05",
+      "page": 5,
+      "row": 5,
+      "english": "digital literacy",
+      "chinese": "数字素养",
+      "original": {
+        "english": "digital literacy",
+        "chinese": "数字素养"
+      }
+    },
+    {
+      "id": "p05-r06",
+      "topicId": "t06",
+      "page": 5,
+      "row": 6,
+      "english": "comfort zone",
+      "chinese": "舒适区",
+      "original": {
+        "english": "comfort zone",
+        "chinese": "舒适区"
+      }
+    },
+    {
+      "id": "p05-r07",
+      "topicId": "t06",
+      "page": 5,
+      "row": 7,
+      "english": "mental state / mental health / psychological health / physical and mental health",
+      "chinese": "心理状态 / 心理健康 / 身心健康",
+      "original": {
+        "english": "mental state / mental health / psychological health / physical and mental health",
+        "chinese": "心理状态 / 心理健康 / 身心健康"
+      },
+      "note": "mental health / psychological health 共用“心理健康”；physical and mental health 对应“身心健康”。"
+    },
+    {
+      "id": "p05-r08",
+      "topicId": "t06",
+      "page": 5,
+      "row": 8,
+      "english": "anxiety / anxious / depressed / depression",
+      "chinese": "焦虑（n.）/ 焦虑的 / 抑郁的 / 抑郁（n.）",
+      "original": {
+        "english": "anxiety / anxious / depressed / depression",
+        "chinese": "焦虑（n.）/ 焦虑的 / 抑郁的 / 抑郁（n.）"
+      }
+    },
+    {
+      "id": "p05-r09",
+      "topicId": "t06",
+      "page": 5,
+      "row": 9,
+      "english": "burnout",
+      "chinese": "倦怠",
+      "original": {
+        "english": "burnout",
+        "chinese": "倦怠"
+      }
+    },
+    {
+      "id": "p05-r10",
+      "topicId": "t06",
+      "page": 5,
+      "row": 10,
+      "english": "peer pressure",
+      "chinese": "同辈压力",
+      "original": {
+        "english": "peer pressure",
+        "chinese": "同辈压力"
+      }
+    },
+    {
+      "id": "p05-r11",
+      "topicId": "t06",
+      "page": 5,
+      "row": 11,
+      "english": "self-esteem / self-confidence / self-discipline",
+      "chinese": "自尊 / 自信 / 自律",
+      "original": {
+        "english": "self-esteem / self-confidence / self-discipline",
+        "chinese": "自尊 / 自信 / 自律"
+      }
+    },
+    {
+      "id": "p05-r12",
+      "topicId": "t06",
+      "page": 5,
+      "row": 12,
+      "english": "delayed gratification (satisfaction) / instant gratification",
+      "chinese": "延迟满足 / 即时满足",
+      "original": {
+        "english": "delayed gratification (satisfaction) / instant gratification",
+        "chinese": "延迟满足 / 及时满足"
+      },
+      "note": "原译“及时满足”校为“即时满足”，对应 instant gratification。"
+    },
+    {
+      "id": "p05-r13",
+      "topicId": "t06",
+      "page": 5,
+      "row": 13,
+      "english": "concentration / focus on / concentrate on",
+      "chinese": "专注力 / 专注于",
+      "original": {
+        "english": "concentration / focus on / concentrate on",
+        "chinese": "专注力 / 专注于"
+      }
+    },
+    {
+      "id": "p05-r14",
+      "topicId": "t06",
+      "page": 5,
+      "row": 14,
+      "english": "distraction",
+      "chinese": "分心",
+      "original": {
+        "english": "distraction",
+        "chinese": "分心"
+      }
+    },
+    {
+      "id": "p05-r15",
+      "topicId": "t06",
+      "page": 5,
+      "row": 15,
+      "english": "procrastination / procrastinate",
+      "chinese": "拖延（n.）/ 拖延（v.）",
+      "original": {
+        "english": "procrastination / procrastinate",
+        "chinese": "拖延（n.）/ 拖延（v.）"
+      }
+    },
+    {
+      "id": "p05-r16",
+      "topicId": "t06",
+      "page": 5,
+      "row": 16,
+      "english": "resilience / resilient",
+      "chinese": "心理韧性（逆商）/ 有韧性的",
+      "original": {
+        "english": "resilience / resilient",
+        "chinese": "心理韧性（逆商）/ 有韧性的"
+      }
+    },
+    {
+      "id": "p05-r17",
+      "topicId": "t06",
+      "page": 5,
+      "row": 17,
+      "english": "adaptability",
+      "chinese": "适应能力",
+      "original": {
+        "english": "adaptability",
+        "chinese": "适应能力"
+      }
+    },
+    {
+      "id": "p05-r18",
+      "topicId": "t06",
+      "page": 5,
+      "row": 18,
+      "english": "intrinsic motivation",
+      "chinese": "内在动力",
+      "original": {
+        "english": "intrinsic motivation",
+        "chinese": "内在动力"
+      }
+    },
+    {
+      "id": "p05-r19",
+      "topicId": "t06",
+      "page": 5,
+      "row": 19,
+      "english": "sense of achievement / fulfillment",
+      "chinese": "成就感",
+      "original": {
+        "english": "sense of achievement / fulfillment",
+        "chinese": "成就感"
+      }
+    },
+    {
+      "id": "p05-r20",
+      "topicId": "t06",
+      "page": 5,
+      "row": 20,
+      "english": "setback",
+      "chinese": "挫折",
+      "original": {
+        "english": "setback",
+        "chinese": "挫折"
+      }
+    },
+    {
+      "id": "p05-r21",
+      "topicId": "t06",
+      "page": 5,
+      "row": 21,
+      "english": "coping mechanism",
+      "chinese": "应对机制",
+      "original": {
+        "english": "coping mechanism",
+        "chinese": "应对机制"
+      }
+    },
+    {
+      "id": "p05-r22",
+      "topicId": "t06",
+      "page": 5,
+      "row": 22,
+      "english": "emotional regulation",
+      "chinese": "情绪管理",
+      "original": {
+        "english": "emotional regulation",
+        "chinese": "情绪管理"
+      }
+    },
+    {
+      "id": "p05-r23",
+      "topicId": "t07",
+      "page": 5,
+      "row": 23,
+      "english": "career / career development / workplace",
+      "chinese": "职业生涯 / 职业发展 / 职场",
+      "original": {
+        "english": "career / career development / workplace",
+        "chinese": "职业生涯 / 职业发展 / 职场"
+      }
+    },
+    {
+      "id": "p05-r24",
+      "topicId": "t07",
+      "page": 5,
+      "row": 24,
+      "english": "workforce / labour",
+      "chinese": "劳动力",
+      "original": {
+        "english": "workforce / labour",
+        "chinese": "劳动力"
+      }
+    },
+    {
+      "id": "p06-r01",
+      "topicId": "t07",
+      "page": 6,
+      "row": 1,
+      "english": "employment / employable / unemployment",
+      "chinese": "就业 / 有就业能力的 / 失业",
+      "original": {
+        "english": "employment / employable / unemployment",
+        "chinese": "就业 / 有就业能力的 / 失业"
+      }
+    },
+    {
+      "id": "p06-r02",
+      "topicId": "t07",
+      "page": 6,
+      "row": 2,
+      "english": "quit / resign",
+      "chinese": "辞职",
+      "original": {
+        "english": "quit / resign",
+        "chinese": "辞职"
+      }
+    },
+    {
+      "id": "p06-r03",
+      "topicId": "t07",
+      "page": 6,
+      "row": 3,
+      "english": "flexible employment / gig economy",
+      "chinese": "灵活就业 / 零工经济",
+      "original": {
+        "english": "flexible employment / gig economy",
+        "chinese": "灵活就业 / 零工经济"
+      }
+    },
+    {
+      "id": "p06-r04",
+      "topicId": "t07",
+      "page": 6,
+      "row": 4,
+      "english": "remote working / work-life balance",
+      "chinese": "远程办公 / 工作与生活平衡",
+      "original": {
+        "english": "remote working / work-life balance",
+        "chinese": "远程办公 / 工作与生活平衡"
+      }
+    },
+    {
+      "id": "p06-r05",
+      "topicId": "t07",
+      "page": 6,
+      "row": 5,
+      "english": "productivity",
+      "chinese": "生产率",
+      "original": {
+        "english": "productivity",
+        "chinese": "生产率"
+      }
+    },
+    {
+      "id": "p06-r06",
+      "topicId": "t07",
+      "page": 6,
+      "row": 6,
+      "english": "lifelong learning / vocational skills / vocational training",
+      "chinese": "终身学习 / 职业技能 / 职业培训",
+      "original": {
+        "english": "lifelong learning / vocational skills / vocational training",
+        "chinese": "终身学习 / 职业技能 / 职业培训"
+      }
+    },
+    {
+      "id": "p06-r07",
+      "topicId": "t07",
+      "page": 6,
+      "row": 7,
+      "english": "discriminate / discrimination / workplace discrimination",
+      "chinese": "歧视（v.）/ 歧视（n.）/ 职场歧视",
+      "original": {
+        "english": "discriminate / discrimination / workplace discrimination",
+        "chinese": "歧视（v.）/ 歧视（n.）/ 职场歧视"
+      }
+    },
+    {
+      "id": "p06-r08",
+      "topicId": "t07",
+      "page": 6,
+      "row": 8,
+      "english": "bias / prejudice / stereotype / cliché",
+      "chinese": "偏见 / 成见 / 刻板印象 / 陈词滥调",
+      "original": {
+        "english": "bias / prejudice / stereotype / cliché",
+        "chinese": "偏见 / 成见 / 刻板印象 / 陈词滥调"
+      }
+    },
+    {
+      "id": "p06-r09",
+      "topicId": "t07",
+      "page": 6,
+      "row": 9,
+      "english": "gender equality / sexism",
+      "chinese": "性别平等 / 性别歧视",
+      "original": {
+        "english": "gender equality / sexism",
+        "chinese": "性别平等 / 性别歧视"
+      }
+    },
+    {
+      "id": "p06-r10",
+      "topicId": "t07",
+      "page": 6,
+      "row": 10,
+      "english": "racial / race / racism / racist",
+      "chinese": "种族的 / 种族 / 种族主义 / 种族主义者",
+      "original": {
+        "english": "racial / race / racism / racist",
+        "chinese": "种族的 / 种族 / 种族主义 / 种族主义者"
+      }
+    },
+    {
+      "id": "p06-r11",
+      "topicId": "t08",
+      "page": 6,
+      "row": 11,
+      "english": "real economy / digital economy",
+      "chinese": "实体经济 / 数字经济",
+      "original": {
+        "english": "real economy / digital economy",
+        "chinese": "实体经济 / 数字经济"
+      }
+    },
+    {
+      "id": "p06-r12",
+      "topicId": "t08",
+      "page": 6,
+      "row": 12,
+      "english": "private economy / state-owned economy",
+      "chinese": "民营经济 / 国有经济",
+      "original": {
+        "english": "private economy / state-owned economy",
+        "chinese": "民营经济 / 国有经济"
+      }
+    },
+    {
+      "id": "p06-r13",
+      "topicId": "t08",
+      "page": 6,
+      "row": 13,
+      "english": "digital commerce / e-commerce / online shopping",
+      "chinese": "数字商务 / 电子商务 / 网购",
+      "original": {
+        "english": "digital commerce / e-commerce / online shopping",
+        "chinese": "数字商务 / 电子商务 / 网购"
+      }
+    },
+    {
+      "id": "p06-r14",
+      "topicId": "t08",
+      "page": 6,
+      "row": 14,
+      "english": "consumer / consumption / consume / consumerism",
+      "chinese": "消费者 / 消费 / 消耗 / 消费主义",
+      "original": {
+        "english": "consumer / consumption / consume / consumerism",
+        "chinese": "消费者 / 消费 / 消耗 / 消费主义"
+      }
+    },
+    {
+      "id": "p06-r15",
+      "topicId": "t08",
+      "page": 6,
+      "row": 15,
+      "english": "value for money / cost-effective",
+      "chinese": "性价比 / 高性价比的",
+      "original": {
+        "english": "value for money / cost-effective",
+        "chinese": "性价比 / 高性价比的"
+      }
+    },
+    {
+      "id": "p06-r16",
+      "topicId": "t08",
+      "page": 6,
+      "row": 16,
+      "english": "cost of living / living expenses",
+      "chinese": "生活成本 / 生活开支",
+      "original": {
+        "english": "cost of living / living expenses",
+        "chinese": "生活成本 / 生活开支"
+      }
+    },
+    {
+      "id": "p06-r17",
+      "topicId": "t08",
+      "page": 6,
+      "row": 17,
+      "english": "financial literacy",
+      "chinese": "金融素养",
+      "original": {
+        "english": "financial literacy",
+        "chinese": "金融素养"
+      }
+    },
+    {
+      "id": "p06-r18",
+      "topicId": "t08",
+      "page": 6,
+      "row": 18,
+      "english": "budget / savings / debt",
+      "chinese": "预算 / 储蓄 / 债务",
+      "original": {
+        "english": "budget / savings / debt",
+        "chinese": "预算 / 储蓄 / 债务"
+      }
+    },
+    {
+      "id": "p06-r19",
+      "topicId": "t08",
+      "page": 6,
+      "row": 19,
+      "english": "tax / taxation / levy tax on / tariff",
+      "chinese": "税收 / 征税 / 对……征税 / 关税",
+      "original": {
+        "english": "tax / taxation / levy tax on / tariff",
+        "chinese": "税收 / 征税 / 对……征税 / 关税"
+      }
+    },
+    {
+      "id": "p06-r20",
+      "topicId": "t08",
+      "page": 6,
+      "row": 20,
+      "english": "financial / fiscal / stimulus",
+      "chinese": "财政的、财务的 / 财政的 / 刺激",
+      "original": {
+        "english": "financial / fiscal / stimulus",
+        "chinese": "财政的、财务的 / 财政的 / 刺激"
+      }
+    },
+    {
+      "id": "p06-r21",
+      "topicId": "t08",
+      "page": 6,
+      "row": 21,
+      "english": "inflation / deflation",
+      "chinese": "通货膨胀 / 通货紧缩",
+      "original": {
+        "english": "inflation / deflation",
+        "chinese": "通货膨胀 / 通货紧缩"
+      }
+    },
+    {
+      "id": "p06-r22",
+      "topicId": "t08",
+      "page": 6,
+      "row": 22,
+      "english": "advanced manufacturing",
+      "chinese": "先进制造业",
+      "original": {
+        "english": "advanced manufacturing",
+        "chinese": "先进制造业"
+      }
+    },
+    {
+      "id": "p06-r23",
+      "topicId": "t08",
+      "page": 6,
+      "row": 23,
+      "english": "supply chain / industrial chain / chain shop",
+      "chinese": "供应链 / 产业链 / 连锁店",
+      "original": {
+        "english": "supply chain / industrial chain / chain shop",
+        "chinese": "供应链 / 产业链 / 连锁店"
+      }
+    },
+    {
+      "id": "p06-r24",
+      "topicId": "t08",
+      "page": 6,
+      "row": 24,
+      "english": "industrial upgrading / modern industrial system",
+      "chinese": "产业升级 / 现代化产业体系",
+      "original": {
+        "english": "industrial upgrading / modern industrial system",
+        "chinese": "产业升级 / 现代化产业体系"
+      }
+    },
+    {
+      "id": "p06-r25",
+      "topicId": "t08",
+      "page": 6,
+      "row": 25,
+      "english": "business environment / improve business environment / market access",
+      "chinese": "营商环境 / 优化营商环境 / 市场准入",
+      "original": {
+        "english": "business environment / improve business environment / market access",
+        "chinese": "营商环境 / 优化营商环境 / 市场准入"
+      }
+    },
+    {
+      "id": "p07-r01",
+      "topicId": "t09",
+      "page": 7,
+      "row": 1,
+      "english": "environmentally friendly / environmental protection",
+      "chinese": "环保的 / 环境保护",
+      "original": {
+        "english": "environmentally friendly / environmental protection",
+        "chinese": "环保的 / 环境保护"
+      }
+    },
+    {
+      "id": "p07-r02",
+      "topicId": "t09",
+      "page": 7,
+      "row": 2,
+      "english": "pollution / plastic / microplastics / plastic pollution",
+      "chinese": "污染 / 塑料 / 微塑料 / 塑料污染",
+      "original": {
+        "english": "pollution / plastic / microplastics / plastic pollution",
+        "chinese": "污染 / 塑料 / 微塑料 / 塑料污染"
+      }
+    },
+    {
+      "id": "p07-r03",
+      "topicId": "t09",
+      "page": 7,
+      "row": 3,
+      "english": "climate change / climate crisis / global warming",
+      "chinese": "气候变化 / 气候危机 / 全球变暖",
+      "original": {
+        "english": "climate change / climate crisis / global warming",
+        "chinese": "气候变化 / 气候危机 / 全球变暖"
+      }
+    },
+    {
+      "id": "p07-r04",
+      "topicId": "t09",
+      "page": 7,
+      "row": 4,
+      "english": "extreme weather",
+      "chinese": "极端天气",
+      "original": {
+        "english": "extreme weather",
+        "chinese": "极端天气"
+      }
+    },
+    {
+      "id": "p07-r05",
+      "topicId": "t09",
+      "page": 7,
+      "row": 5,
+      "english": "disaster / earthquake / flood / drought",
+      "chinese": "灾难 / 地震 / 洪水 / 干旱",
+      "original": {
+        "english": "disaster / earthquake / flood / drought",
+        "chinese": "灾难 / 地震 / 洪水 / 干旱"
+      }
+    },
+    {
+      "id": "p07-r06",
+      "topicId": "t09",
+      "page": 7,
+      "row": 6,
+      "english": "urban heat island effect",
+      "chinese": "城市热岛效应",
+      "original": {
+        "english": "urban heat island effect",
+        "chinese": "城市热岛效应"
+      }
+    },
+    {
+      "id": "p07-r07",
+      "topicId": "t09",
+      "page": 7,
+      "row": 7,
+      "english": "carbon footprint / carbon emission / emit",
+      "chinese": "碳足迹 / 碳排放 / 排放",
+      "original": {
+        "english": "carbon footprint / carbon emission / emit",
+        "chinese": "碳足迹 / 碳排放 / 排放"
+      }
+    },
+    {
+      "id": "p07-r08",
+      "topicId": "t09",
+      "page": 7,
+      "row": 8,
+      "english": "greenhouse gases / greenhouse effect",
+      "chinese": "温室气体 / 温室效应",
+      "original": {
+        "english": "greenhouse gases / greenhouse effect",
+        "chinese": "温室气体 / 温室效应"
+      }
+    },
+    {
+      "id": "p07-r09",
+      "topicId": "t09",
+      "page": 7,
+      "row": 9,
+      "english": "fossil fuel",
+      "chinese": "化石燃料",
+      "original": {
+        "english": "fossil fuel",
+        "chinese": "化石燃料"
+      }
+    },
+    {
+      "id": "p07-r10",
+      "topicId": "t09",
+      "page": 7,
+      "row": 10,
+      "english": "renewable energy / solar power / wind power / hydro power / battery",
+      "chinese": "可再生能源 / 太阳能 / 风能 / 水电 / 电池",
+      "original": {
+        "english": "renewable energy / solar power / wind power / hydro power / battery",
+        "chinese": "可再生能源 / 太阳能 / 风能 / 水电 / 电池"
+      }
+    },
+    {
+      "id": "p07-r11",
+      "topicId": "t09",
+      "page": 7,
+      "row": 11,
+      "english": "new energy vehicle",
+      "chinese": "新能源汽车",
+      "original": {
+        "english": "new energy vehicle",
+        "chinese": "新能源汽车"
+      }
+    },
+    {
+      "id": "p07-r12",
+      "topicId": "t09",
+      "page": 7,
+      "row": 12,
+      "english": "green travel / sustainable development",
+      "chinese": "绿色出行 / 可持续发展",
+      "original": {
+        "english": "green travel / sustainable development",
+        "chinese": "绿色出行 / 可持续发展"
+      }
+    },
+    {
+      "id": "p07-r13",
+      "topicId": "t09",
+      "page": 7,
+      "row": 13,
+      "english": "ecological / ecosystem / biodiversity",
+      "chinese": "生态的 / 生态系统 / 生物多样性",
+      "original": {
+        "english": "ecological / ecosystem / biodiversity",
+        "chinese": "生态的 / 生态系统 / 生物多样性"
+      }
+    },
+    {
+      "id": "p07-r14",
+      "topicId": "t09",
+      "page": 7,
+      "row": 14,
+      "english": "ecological restoration / restore",
+      "chinese": "生态修复 / 修复",
+      "original": {
+        "english": "ecological restoration / restore",
+        "chinese": "生态修复 / 修复"
+      }
+    },
+    {
+      "id": "p07-r15",
+      "topicId": "t09",
+      "page": 7,
+      "row": 15,
+      "english": "habitat / habitat loss",
+      "chinese": "栖息地 / 栖息地丧失",
+      "original": {
+        "english": "habitat / habitat loss",
+        "chinese": "栖息地 / 栖息地丧失"
+      }
+    },
+    {
+      "id": "p07-r16",
+      "topicId": "t09",
+      "page": 7,
+      "row": 16,
+      "english": "forest / deforestation / afforestation",
+      "chinese": "森林 / 毁林 / 植树造林",
+      "original": {
+        "english": "forest / deforestation / afforestation",
+        "chinese": "森林 / 毁林 / 植树造林"
+      }
+    },
+    {
+      "id": "p07-r17",
+      "topicId": "t09",
+      "page": 7,
+      "row": 17,
+      "english": "waste sorting / recycle / waste reduction",
+      "chinese": "垃圾分类 / 回收利用 / 减少浪费",
+      "original": {
+        "english": "waste sorting / recycle / waste reduction",
+        "chinese": "垃圾分类 / 回收利用 / 减少浪费"
+      }
+    },
+    {
+      "id": "p07-r18",
+      "topicId": "t09",
+      "page": 7,
+      "row": 18,
+      "english": "green and low-carbon transition",
+      "chinese": "绿色低碳转型",
+      "original": {
+        "english": "green and low-carbon transition",
+        "chinese": "绿色低碳转型"
+      }
+    },
+    {
+      "id": "p07-r19",
+      "topicId": "t10",
+      "page": 7,
+      "row": 19,
+      "english": "health / fitness / healthy / fit",
+      "chinese": "健康 / 健身 / 健康的 / 健壮的",
+      "original": {
+        "english": "health / fitness / healthy / fit",
+        "chinese": "健康 / 健身 / 健康的 / 健壮的"
+      }
+    },
+    {
+      "id": "p07-r20",
+      "topicId": "t10",
+      "page": 7,
+      "row": 20,
+      "english": "public health / health care / medical / medicine",
+      "chinese": "公共卫生 / 医疗保健 / 医疗的 / 医学、药物",
+      "original": {
+        "english": "public health / health care / medical / medicine",
+        "chinese": "公共卫生 / 医疗保健 / 医疗的 / 医学、药物"
+      }
+    },
+    {
+      "id": "p07-r21",
+      "topicId": "t10",
+      "page": 7,
+      "row": 21,
+      "english": "pill / capsule / injection / face mask",
+      "chinese": "药片 / 胶囊 / 注射 / 口罩",
+      "original": {
+        "english": "pill / capsule / injection / face mask",
+        "chinese": "药片 / 胶囊 / 注射 / 口罩"
+      }
+    },
+    {
+      "id": "p07-r22",
+      "topicId": "t10",
+      "page": 7,
+      "row": 22,
+      "english": "illness / disease",
+      "chinese": "疾病",
+      "original": {
+        "english": "illness / disease",
+        "chinese": "疾病"
+      }
+    },
+    {
+      "id": "p07-r23",
+      "topicId": "t10",
+      "page": 7,
+      "row": 23,
+      "english": "sedentary lifestyle",
+      "chinese": "久坐的生活方式",
+      "original": {
+        "english": "sedentary lifestyle",
+        "chinese": "久坐的生活方式"
+      }
+    },
+    {
+      "id": "p07-r24",
+      "topicId": "t10",
+      "page": 7,
+      "row": 24,
+      "english": "sleep deprivation / sleep disorder",
+      "chinese": "睡眠不足 / 睡眠障碍",
+      "original": {
+        "english": "sleep deprivation / sleep disorder",
+        "chinese": "睡眠不足 / 睡眠障碍"
+      }
+    },
+    {
+      "id": "p08-r01",
+      "topicId": "t10",
+      "page": 8,
+      "row": 1,
+      "english": "obesity / obese / fat",
+      "chinese": "肥胖（n.）/ 肥胖的（adj.）/ 胖的",
+      "original": {
+        "english": "obesity / obese / fat",
+        "chinese": "肥胖（n.）/ 肥胖的（adj.）/ 胖的"
+      }
+    },
+    {
+      "id": "p08-r02",
+      "topicId": "t10",
+      "page": 8,
+      "row": 2,
+      "english": "hypertension / high blood pressure",
+      "chinese": "高血压",
+      "original": {
+        "english": "hypertension / high blood pressure",
+        "chinese": "高血压"
+      }
+    },
+    {
+      "id": "p08-r03",
+      "topicId": "t10",
+      "page": 8,
+      "row": 3,
+      "english": "diabetes / type",
+      "chinese": "糖尿病 / 类型",
+      "original": {
+        "english": "diabetes / type",
+        "chinese": "糖尿病 / 类型"
+      }
+    },
+    {
+      "id": "p08-r04",
+      "topicId": "t10",
+      "page": 8,
+      "row": 4,
+      "english": "stroke / heart disease / heart attack",
+      "chinese": "中风 / 心脏病 / 心脏病发作",
+      "original": {
+        "english": "stroke / heart disease / heart attack",
+        "chinese": "中风 / 心脏病 / 心脏病发作"
+      }
+    },
+    {
+      "id": "p08-r05",
+      "topicId": "t10",
+      "page": 8,
+      "row": 5,
+      "english": "chronic / acute / cardiovascular",
+      "chinese": "慢性的 / 急性的 / 心血管的",
+      "original": {
+        "english": "chronic / acute / cardiovascular",
+        "chinese": "慢性的 / 急性的 / 心血管的"
+      }
+    },
+    {
+      "id": "p08-r06",
+      "topicId": "t10",
+      "page": 8,
+      "row": 6,
+      "english": "cognitive ability decline / dementia",
+      "chinese": "认知能力下降 / 痴呆",
+      "original": {
+        "english": "cognitive ability decline / dementia",
+        "chinese": "认知能力下降 / 痴呆"
+      }
+    },
+    {
+      "id": "p08-r07",
+      "topicId": "t10",
+      "page": 8,
+      "row": 7,
+      "english": "immune system / immunity / immune",
+      "chinese": "免疫系统 / 免疫力 / 免疫的",
+      "original": {
+        "english": "immune system / immunity / immune",
+        "chinese": "免疫系统 / 免疫力 / 免疫的"
+      }
+    },
+    {
+      "id": "p08-r08",
+      "topicId": "t10",
+      "page": 8,
+      "row": 8,
+      "english": "bacteria / virus / microorganism / viral / go viral",
+      "chinese": "细菌 / 病毒 / 微生物 / 病毒性的 / 走红",
+      "original": {
+        "english": "bacteria / virus / microorganism / viral / go viral",
+        "chinese": "细菌 / 病毒 / 微生物 / 病毒性的 / 走红"
+      }
+    },
+    {
+      "id": "p08-r09",
+      "topicId": "t10",
+      "page": 8,
+      "row": 9,
+      "english": "infection / infected / infectious",
+      "chinese": "感染（n.）/ 受感染的 / 传染性的",
+      "original": {
+        "english": "infection / infected / infectious",
+        "chinese": "感染（n.）/ 受感染的 / 传染性的"
+      }
+    },
+    {
+      "id": "p08-r10",
+      "topicId": "t10",
+      "page": 8,
+      "row": 10,
+      "english": "epidemic / pandemic",
+      "chinese": "流行病 / 全球大流行病",
+      "original": {
+        "english": "epidemic / pandemic",
+        "chinese": "流行病 / 全球大流行病"
+      }
+    },
+    {
+      "id": "p08-r11",
+      "topicId": "t10",
+      "page": 8,
+      "row": 11,
+      "english": "vaccination / vaccinate",
+      "chinese": "接种疫苗（n.）/ 接种疫苗（v.）",
+      "original": {
+        "english": "vaccination / vaccinate",
+        "chinese": "接种疫苗（n.）/ 接种疫苗（v.）"
+      }
+    },
+    {
+      "id": "p08-r12",
+      "topicId": "t10",
+      "page": 8,
+      "row": 12,
+      "english": "symptom",
+      "chinese": "症状",
+      "original": {
+        "english": "symptom",
+        "chinese": "症状"
+      }
+    },
+    {
+      "id": "p08-r13",
+      "topicId": "t10",
+      "page": 8,
+      "row": 13,
+      "english": "diagnose / diagnosis",
+      "chinese": "诊断（v.）/ 诊断（n.）",
+      "original": {
+        "english": "diagnose / diagnosis",
+        "chinese": "诊断（v.）/ 诊断（n.）"
+      }
+    },
+    {
+      "id": "p08-r14",
+      "topicId": "t10",
+      "page": 8,
+      "row": 14,
+      "english": "treatment / treat / therapy / prevention",
+      "chinese": "治疗（n.）/ 治疗（v.）/ 疗法 / 预防",
+      "original": {
+        "english": "treatment / treat / therapy / prevention",
+        "chinese": "治疗（n.）/ 治疗（v.）/ 疗法 / 预防"
+      }
+    },
+    {
+      "id": "p08-r15",
+      "topicId": "t10",
+      "page": 8,
+      "row": 15,
+      "english": "telemedicine / recovery",
+      "chinese": "远程医疗 / 康复",
+      "original": {
+        "english": "telemedicine / recovery",
+        "chinese": "远程医疗 / 康复"
+      }
+    },
+    {
+      "id": "p08-r16",
+      "topicId": "t11",
+      "page": 8,
+      "row": 16,
+      "english": "social media / short video / short-form video / short drama",
+      "chinese": "社交媒体 / 短视频 / 短剧",
+      "original": {
+        "english": "social media / short video / short-form video / short drama",
+        "chinese": "社交媒体 / 短视频 / 短剧"
+      },
+      "note": "short video / short-form video 共用“短视频”，short drama 对应“短剧”。"
+    },
+    {
+      "id": "p08-r17",
+      "topicId": "t11",
+      "page": 8,
+      "row": 17,
+      "english": "digital literacy",
+      "chinese": "数字素养",
+      "original": {
+        "english": "digital literacy",
+        "chinese": "数字素养"
+      }
+    },
+    {
+      "id": "p08-r18",
+      "topicId": "t11",
+      "page": 8,
+      "row": 18,
+      "english": "information overload",
+      "chinese": "信息过载",
+      "original": {
+        "english": "information overload",
+        "chinese": "信息过载"
+      }
+    },
+    {
+      "id": "p08-r19",
+      "topicId": "t11",
+      "page": 8,
+      "row": 19,
+      "english": "misinformation / disinformation",
+      "chinese": "不实信息 / 蓄意虚假信息",
+      "original": {
+        "english": "misinformation / disinformation",
+        "chinese": "不实信息 / 蓄意虚假信息"
+      }
+    },
+    {
+      "id": "p08-r20",
+      "topicId": "t11",
+      "page": 8,
+      "row": 20,
+      "english": "filter bubble",
+      "chinese": "信息茧房",
+      "original": {
+        "english": "filter bubble",
+        "chinese": "信息茧房"
+      }
+    },
+    {
+      "id": "p08-r21",
+      "topicId": "t11",
+      "page": 8,
+      "row": 21,
+      "english": "cyberbully / internet addiction / screen time",
+      "chinese": "网络欺凌者；网络欺凌（v.）/ 网瘾 / 屏幕使用时间",
+      "original": {
+        "english": "cyberbully / internet addiction / screen time",
+        "chinese": "网络暴力 / 网瘾 / 屏幕使用时间"
+      },
+      "note": "原译“网络暴力”过于概括；cyberbully 可指网络欺凌者，也可作动词。"
+    },
+    {
+      "id": "p08-r22",
+      "topicId": "t11",
+      "page": 8,
+      "row": 22,
+      "english": "digital divide",
+      "chinese": "数字鸿沟",
+      "original": {
+        "english": "digital divide",
+        "chinese": "数字鸿沟"
+      }
+    },
+    {
+      "id": "p08-r23",
+      "topicId": "t11",
+      "page": 8,
+      "row": 23,
+      "english": "mobile payment / electronic payment",
+      "chinese": "移动支付 / 电子支付",
+      "original": {
+        "english": "mobile payment / electronic payment",
+        "chinese": "移动支付 / 电子支付"
+      }
+    },
+    {
+      "id": "p08-r24",
+      "topicId": "t11",
+      "page": 8,
+      "row": 24,
+      "english": "shared bikes / bike-sharing",
+      "chinese": "共享单车",
+      "original": {
+        "english": "shared bikes / bike-sharing",
+        "chinese": "共享单车"
+      }
+    },
+    {
+      "id": "p08-r25",
+      "topicId": "t11",
+      "page": 8,
+      "row": 25,
+      "english": "express delivery / parcel locker",
+      "chinese": "快递 / 快递柜",
+      "original": {
+        "english": "express delivery / parcel locker",
+        "chinese": "快递 / 快递柜"
+      }
+    },
+    {
+      "id": "p08-r26",
+      "topicId": "t11",
+      "page": 8,
+      "row": 26,
+      "english": "food delivery / takeout food / takeaway / order takeout",
+      "chinese": "外卖 / 点外卖",
+      "original": {
+        "english": "food delivery / takeout food / takeaway / order takeout",
+        "chinese": "外卖 / 点外卖"
+      }
+    },
+    {
+      "id": "p09-r01",
+      "topicId": "t11",
+      "page": 9,
+      "row": 1,
+      "english": "logistics / delivery rider",
+      "chinese": "物流 / 配送骑手",
+      "original": {
+        "english": "logistics / delivery rider",
+        "chinese": "物流 / 配送骑手"
+      }
+    },
+    {
+      "id": "p09-r02",
+      "topicId": "t11",
+      "page": 9,
+      "row": 2,
+      "english": "instant retail / livestreaming e-commerce",
+      "chinese": "即时零售 / 直播带货",
+      "original": {
+        "english": "instant retail / livestreaming e-commerce",
+        "chinese": "即时零售 / 直播带货"
+      }
+    },
+    {
+      "id": "p09-r03",
+      "topicId": "t11",
+      "page": 9,
+      "row": 3,
+      "english": "group buying / community group buying",
+      "chinese": "团购 / 社区团购",
+      "original": {
+        "english": "group buying / community group buying",
+        "chinese": "团购 / 社区团购"
+      }
+    },
+    {
+      "id": "p09-r04",
+      "topicId": "t11",
+      "page": 9,
+      "row": 4,
+      "english": "online to offline (O2O)",
+      "chinese": "线上线下融合",
+      "original": {
+        "english": "online to offline (O2O)",
+        "chinese": "线上线下融合"
+      }
+    },
+    {
+      "id": "p09-r05",
+      "topicId": "t12",
+      "page": 9,
+      "row": 5,
+      "english": "subject / experiment / project / program / poll / survey / questionnaire / vote / study / research",
+      "chinese": "研究对象 / 实验 / 项目 / 方案 / 民意调查 / 调查 / 问卷 / 投票 / 研究",
+      "original": {
+        "english": "subject / experiment / project / program / poll / survey / questionnaire / vote / study / research",
+        "chinese": "研究对象 / 实验 / 项目 / 方案 / 民意调查 / 调查 / 问卷 / 投票 / 研究"
+      },
+      "note": "原资料将 study / research 共用“研究”；本组为科研相关词，不全部互为同义词。"
+    },
+    {
+      "id": "p09-r06",
+      "topicId": "t12",
+      "page": 9,
+      "row": 6,
+      "english": "aim / goal / objective / purpose / intention / to do / target",
+      "chinese": "实验目的 / 目标",
+      "original": {
+        "english": "aim / goal / objective / purpose / intention / to do / target",
+        "chinese": "实验目的 / 目标"
+      },
+      "note": "原文将 to do 列于目的表达组；它是不定式结构，不是独立名词。"
+    },
+    {
+      "id": "p09-r07",
+      "topicId": "t12",
+      "page": 9,
+      "row": 7,
+      "english": "practice / means / initiative / measure / method / way",
+      "chinese": "实验手段 / 举措 / 方法",
+      "original": {
+        "english": "practice / means / initiative / measure / method / way",
+        "chinese": "实验手段 / 举措 / 方法"
+      }
+    },
+    {
+      "id": "p09-r08",
+      "topicId": "t12",
+      "page": 9,
+      "row": 8,
+      "english": "consequence",
+      "chinese": "结果、后果",
+      "original": {
+        "english": "consequence",
+        "chinese": "结果、后果"
+      }
+    },
+    {
+      "id": "p09-r09",
+      "topicId": "t12",
+      "page": 9,
+      "row": 9,
+      "english": "find (found) / suggest / indicate / demonstrate / illustrate / reveal / display / show / turn out",
+      "chinese": "发现 / 表明 / 指出 / 证明 / 说明 / 揭示 / 展示 / 结果是",
+      "original": {
+        "english": "find (found) / suggest / indicate / demonstrate / illustrate / reveal / display / show / turn out",
+        "chinese": "发现 / 表明 / 指出 / 证明 / 说明 / 揭示 / 展示 / 结果是"
+      }
+    },
+    {
+      "id": "p09-r10",
+      "topicId": "t12",
+      "page": 9,
+      "row": 10,
+      "english": "respondent / participant",
+      "chinese": "受访者（回应者）/ 参与者",
+      "original": {
+        "english": "respondent / participant",
+        "chinese": "受访者（回应者）/ 参与者"
+      }
+    },
+    {
+      "id": "p09-r11",
+      "topicId": "t12",
+      "page": 9,
+      "row": 11,
+      "english": "author / researcher / colleague / team",
+      "chinese": "作者 / 研究人员 / 同事 / 团队",
+      "original": {
+        "english": "author / researcher / colleague / team",
+        "chinese": "作者 / 研究人员 / 同事 / 团队"
+      }
+    },
+    {
+      "id": "p09-r12",
+      "topicId": "t12",
+      "page": 9,
+      "row": 12,
+      "english": "hypothesis / variable",
+      "chinese": "假设 / 变量",
+      "original": {
+        "english": "hypothesis / variable",
+        "chinese": "假设 / 变量"
+      }
+    },
+    {
+      "id": "p09-r13",
+      "topicId": "t12",
+      "page": 9,
+      "row": 13,
+      "english": "correlation / causation",
+      "chinese": "相关性 / 因果关系",
+      "original": {
+        "english": "correlation / causation",
+        "chinese": "相关性 / 因果关系"
+      }
+    },
+    {
+      "id": "p09-r14",
+      "topicId": "t13",
+      "page": 9,
+      "row": 14,
+      "english": "submission / submit",
+      "chinese": "投稿、提交（n.）/ 提交（v.）",
+      "original": {
+        "english": "submission / submit",
+        "chinese": "投稿、提交（n.）/ 提交（v.）"
+      }
+    },
+    {
+      "id": "p09-r15",
+      "topicId": "t13",
+      "page": 9,
+      "row": 15,
+      "english": "proposal / application / apply / app / recommendation",
+      "chinese": "提案（建议信）/ 申请 / 申请（v.）/ 应用程序 / 建议",
+      "original": {
+        "english": "proposal / application / apply / app / recommendation",
+        "chinese": "提案（建议信）/ 申请 / 申请（v.）/ 应用程序 / 建议"
+      }
+    },
+    {
+      "id": "p09-r16",
+      "topicId": "t13",
+      "page": 9,
+      "row": 16,
+      "english": "notice / announcement / news report / report",
+      "chinese": "通知 / 公告 / 新闻报告 / 报告",
+      "original": {
+        "english": "notice / announcement / news report / report",
+        "chinese": "通知 / 公告 / 新闻报告 / 报告"
+      }
+    },
+    {
+      "id": "p09-r17",
+      "topicId": "t13",
+      "page": 9,
+      "row": 17,
+      "english": "resume / CV",
+      "chinese": "简历",
+      "original": {
+        "english": "resume / CV",
+        "chinese": "简历"
+      }
+    },
+    {
+      "id": "p09-r18",
+      "topicId": "t13",
+      "page": 9,
+      "row": 18,
+      "english": "introduction / summary / survey / advertisement / essay",
+      "chinese": "简介 / 总结 / 调查 / 广告 / 短文（议论文）",
+      "original": {
+        "english": "introduction / summary / survey / advertisement / essay",
+        "chinese": "简介 / 总结 / 调查 / 广告 / 短文（议论文）"
+      }
+    },
+    {
+      "id": "p09-r19",
+      "topicId": "t13",
+      "page": 9,
+      "row": 19,
+      "english": "perspective / phenomenon / controversy",
+      "chinese": "观点 / 现象 / 争议",
+      "original": {
+        "english": "perspective / phenomenon / controversy",
+        "chinese": "观点 / 现象 / 争议"
+      }
+    },
+    {
+      "id": "p09-r20",
+      "topicId": "t13",
+      "page": 9,
+      "row": 20,
+      "english": "significance / necessity / feasibility",
+      "chinese": "重要性 / 必要性 / 可行性",
+      "original": {
+        "english": "significance / necessity / feasibility",
+        "chinese": "重要性 / 必要性 / 可行性"
+      }
+    },
+    {
+      "id": "p09-r21",
+      "topicId": "t13",
+      "page": 9,
+      "row": 21,
+      "english": "measure / solution",
+      "chinese": "措施 / 解决方法",
+      "original": {
+        "english": "measure / solution",
+        "chinese": "措施 / 解决方法"
+      }
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 import type {Vocabulary,LearningState,Status,Entry,Settings} from '../types.ts';
 export const STORAGE_KEY='cet6-vocabulary.learning.v1';
 export const VOCAB_KEY='cet6-vocabulary.custom.v1';
+export const VOCAB_SOURCE_KEY='cet6-vocabulary.library-source.v1';
+export function resolveVocabulary(builtin:Vocabulary,customRaw:string|null,source:string|null):Vocabulary {
+ return source==='custom'&&customRaw?validateVocabulary(JSON.parse(customRaw)):builtin;
+}
 export const statuses:Status[]=['new','unknown','fuzzy','mastered'];
 export const statusLabels:Record<Status,string>={new:'未学习',unknown:'不认识',fuzzy:'模糊',mastered:'已掌握'};
 export const defaults=():LearningState=>({schemaVersion:1,records:{},days:{},tests:[],settings:{mode:'all',theme:'system',goal:20,voice:'en-US',slow:false,view:'learn',topic:'all',filter:'all',search:'',focus:false,lastId:''}});

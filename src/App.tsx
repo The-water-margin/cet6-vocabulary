@@ -10,7 +10,7 @@ import Settings from './pages/Settings';
 const nav=[{id:'learn',label:'词汇学习',icon:BookOpen},{id:'topics',label:'主题分类',icon:Layers},{id:'favorites',label:'生词本',icon:Bookmark},{id:'quiz',label:'随机自测',icon:Shuffle},{id:'sprint',label:'考前冲刺',icon:Flame},{id:'stats',label:'学习统计',icon:ChartNoAxesCombined},{id:'settings',label:'设置与备份',icon:SettingsIcon}] as const;
 const modes:{id:Mode;label:string}[]=[{id:'all',label:'全部显示'},{id:'hide-zh',label:'遮中文'},{id:'hide-en',label:'遮英文'}];
 export default function App(){
- const {state,update,settings,vocabulary,restore,installVocabulary,warning,setWarning}=useLearning();
+ const {state,update,settings,vocabulary,restore,installVocabulary,useBuiltin,useImported,hasImported,builtinCount,warning,setWarning}=useLearning();
  const [revealed,setRevealed]=useState<Set<string>>(new Set()),[message,setMessage]=useState(''),[menu,setMenu]=useState(false),[shuffleKey,setShuffleKey]=useState(0);
  const {view,mode,topic,search,filter,focus}=state.settings;
  const notify=useCallback((s:string)=>setMessage(s),[]);
@@ -49,7 +49,7 @@ export default function App(){
  {view==='topics'&&<section className="page-section"><p className="eyebrow">EXPLORE BY THEME</p><h1>从一个主题，串起一组表达</h1><p className="lede">保留原资料的分类与顺序，建立词汇之间的联系。</p><div className="topic-tiles">{vocabulary.topics.map(t=>{const entries=vocabulary.entries.filter(e=>e.topicId===t.id),n=stats(entries,state).mastered;return <button className="panel topic-tile" key={t.id} onClick={()=>selectTopic(t.id)}><Layers size={23}/><h2>{t.name}</h2><p>{entries.length} 组词条 · 已掌握 {n}</p><progress value={n} max={entries.length||1}/><span>进入主题学习</span></button>;})}</div></section>}
  {view==='quiz'&&<Quiz vocabulary={vocabulary} state={state} answer={(id,s)=>mark(id,s,true)} complete={complete} speak={speak}/>}
  {view==='stats'&&<Statistics vocabulary={vocabulary} state={state}/>}
- {view==='settings'&&<Settings state={state} vocabulary={vocabulary} settings={settings} restore={restore} install={installVocabulary} speak={speak} notify={notify}/>}
+ {view==='settings'&&<Settings state={state} vocabulary={vocabulary} settings={settings} restore={restore} install={installVocabulary} useBuiltin={useBuiltin} useImported={useImported} hasImported={hasImported} builtinCount={builtinCount} speak={speak} notify={notify}/>}
  <footer className="main-footer"><span className="footer-seal">词</span><p>{vocabulary.source}<br/>{vocabulary.notice}</p><small>记录仅保存在当前浏览器 · 请定期导出备份</small></footer>
  </main></div><nav className="bottom-nav" aria-label="手机快捷导航">{nav.filter(n=>['learn','favorites','quiz','stats','settings'].includes(n.id)).map(n=><button key={n.id} className={view===n.id?'selected':''} onClick={()=>navigate(n.id)}><n.icon size={21}/><span>{n.id==='settings'?'设置':n.label}</span></button>)}</nav>{message&&<div className="toast" role="status"><Check size={19}/><span>{message}</span><button onClick={()=>setMessage('')} aria-label="关闭通知"><X size={17}/></button></div>}</div>;
 }

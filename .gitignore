@@ -3,7 +3,6 @@ dist/
 dist-local/
 artifacts/
 private/
-src/data/vocabulary.json
 *.local
 .env*
 !.env.example
